@@ -73,6 +73,7 @@ const forbidden = [
   'Designed the connector setup workflow so engineers had a documented, repeatable process for configuring client integrations.',
   'ISO 27001 Lead Auditor (in progress)',
   'ISO 27001 Lead Auditor is in progress',
+  'ISO/IEC 42001:2023 Lead Auditor, Mastermind Assurance, in progress',
   'M.S. in Cybersecurity, Maryville University',
   '(501) 749-4031',
   '5017494031',
@@ -166,7 +167,7 @@ assertIncludes(labs, [
   'investigation and alert triage',
   'above 95% across 500+ endpoints',
   'ISO/IEC 42001:2023 Lead Auditor',
-  'ISO/IEC 42001:2023 Lead Auditor, Mastermind Assurance, in progress',
+  'Issued November 2026',
 ], 'labs')
 
 assertIncludes(resume, [
@@ -175,7 +176,9 @@ assertIncludes(resume, [
   '83% GOOD',
   '40% AT RISK',
   'ISO/IEC 27001:2022 Lead Auditor (Certificate of Competency)',
+  'ISO/IEC 42001:2023 Lead Auditor',
   'Certificate of Competency earned through training and a skills-based exam.',
+  'Issued November 2026',
   'XM Cyber Exposure Management Certification',
   'Introduction to Hacking Methodology',
   'Hack Smarter Labs',

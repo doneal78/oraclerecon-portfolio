@@ -423,9 +423,14 @@ export const certifications = [
     detail: "Certificate of Competency earned through training and a skills-based exam.",
     url: "https://www.credly.com/badges/65b58dff-8353-4eaa-b75f-98f19e344e36",
   },
+  {
+    name: "ISO/IEC 42001:2023 Lead Auditor",
+    year: "Issued November 2026",
+    issuer: "Mastermind Assurance",
+    detail: "Certificate of Competency earned through training and a skills-based exam.",
+  },
   { name: "GRC Jumpstart: GRC Foundations in Cybersecurity", year: "May 2025", issuer: "SimplyCyber" },
   { name: "Practical Security Analyst Assessment (PSAA)", year: "In progress" },
-  { name: "ISO/IEC 42001:2023 Lead Auditor", year: "In progress", issuer: "Mastermind Assurance" },
   { name: "Introduction to Hacking Methodology", year: "January 2026", issuer: "Hack Smarter Labs" },
   { name: "Level 1 Cyber Threat Hunting Training", year: "2024" },
   { name: "SOAR Analyst (Siemplify, now Google Cloud)", year: "August 2024" },
@@ -441,7 +446,6 @@ export const education = [
 
 export const currentlyBuilding = [
   "CGE-P (Practitioner): Certified GRC Engineer Practitioner course, In Progress",
-  "ISO/IEC 42001:2023 Lead Auditor, Mastermind Assurance, in progress",
   "Project 11: Audit Readiness Pipeline, Chapter 9 of the GRC Engineering curriculum",
 ]
 
