@@ -13,6 +13,7 @@ const resumeCertNames = [
   'Certified GRC Engineer, Auditor Specialty (CGE-AUD)',
   'ISO/IEC 27001:2022 Lead Auditor',
   'ISO/IEC 42001:2023 Lead Auditor',
+  'Fellow of Management Systems Auditing',
   'GRC Jumpstart: GRC Foundations in Cybersecurity',
   'Introduction to Hacking Methodology',
   'XM Cyber Exposure Management Certification',

@@ -1,7 +1,7 @@
 export const profile = {
   name: "David O'Neal",
   headline: "Building Governance & Controls that hold up in an audit",
-  badge: "Open to remote GRC roles and 1099 healthcare GRC consulting",
+  badge: "Open to GRC and Cybersecurity Consultant positions",
   subline:
     "GRC Analyst and GRC Engineer | Compliance Automation | Remote, Arkansas. CGE-AUD. ISO/IEC 27001:2022 Lead Auditor Certificate of Competency.",
   email: "onealdavide@gmail.com",
@@ -428,6 +428,14 @@ export const certifications = [
     year: "Issued November 2026",
     issuer: "Mastermind Assurance",
     detail: "Certificate of Competency earned through training and a skills-based exam.",
+    url: "https://www.credly.com/badges/17a29276-1b2d-4991-9e11-8421a6f81730/linked_in_profile",
+  },
+  {
+    name: "Fellow of Management Systems Auditing",
+    year: "Issued November 24, 2026",
+    issuer: "Mastermind Assurance",
+    detail: "Certificate of Competency earned through training and skills-based exams.",
+    url: "https://www.credly.com/badges/55587026-f37a-4274-b73e-4cb3de992236/linked_in_profile",
   },
   { name: "GRC Jumpstart: GRC Foundations in Cybersecurity", year: "May 2025", issuer: "SimplyCyber" },
   { name: "Practical Security Analyst Assessment (PSAA)", year: "In progress" },
