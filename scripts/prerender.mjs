@@ -78,6 +78,8 @@ const forbidden = [
   '(501) 749-4031',
   '5017494031',
   'gitlab.com',
+  '1099',
+  'healthcare',
 ]
 const requiredEverywhere = [
   profile.headline,
@@ -121,7 +123,7 @@ for (const page of written) {
 }
 
 assertIncludes(home, [
-  'Open to remote GRC roles and 1099 healthcare GRC consulting',
+  'Open to Cybersecurity Consultant positions',
   'Try the live demo',
   'Email me',
   'Map controls',

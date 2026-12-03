@@ -26,7 +26,7 @@ export default function Layout({ children }) {
         <p className="kicker">Contact</p>
         <h2>Email me</h2>
         <p className="lede">
-          Open to remote GRC roles and 1099 healthcare GRC consulting.
+          Open to Cybersecurity Consultant positions.
         </p>
         <p className="contact-mail">
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
