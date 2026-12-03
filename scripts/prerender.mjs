@@ -123,7 +123,7 @@ for (const page of written) {
 }
 
 assertIncludes(home, [
-  'Open to Cybersecurity Consultant positions',
+  'Open to GRC and Cybersecurity Consultant positions',
   'Try the live demo',
   'Email me',
   'Map controls',

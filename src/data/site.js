@@ -1,7 +1,7 @@
 export const profile = {
   name: "David O'Neal",
   headline: "Building Governance & Controls that hold up in an audit",
-  badge: "Open to Cybersecurity Consultant positions",
+  badge: "Open to GRC and Cybersecurity Consultant positions",
   subline:
     "GRC Analyst and GRC Engineer | Compliance Automation | Remote, Arkansas. CGE-AUD. ISO/IEC 27001:2022 Lead Auditor Certificate of Competency.",
   email: "onealdavide@gmail.com",
