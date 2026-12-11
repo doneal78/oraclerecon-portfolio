@@ -34,7 +34,8 @@ export const whatIDo = [
 export const featured = [
   {
     name: "GRC Assurance Engine",
-    summary: "Vendor and AI tool risk reviews with a tamper-evident decision trail.",
+    summary:
+      "3 frameworks cover vendor and AI tool risk reviews (NIST, plus draft ISO 27001 and ISO 42001 mappings), and each saved decision keeps a SHA-256 hash chain. The live demo uses synthetic data only.",
     auditor: "a traceable record of every decision.",
     href: profile.demo,
     label: "Live demo",
@@ -42,14 +43,16 @@ export const featured = [
   },
   {
     name: "Compliance Pipeline Case Study",
-    summary: "Automated evidence collection in my own AWS lab account.",
+    summary:
+      "3 Rego policies, with 6 of 6 tests passing, block non-compliant Terraform pull requests before merge in my own AWS lab account.",
     auditor: "timestamped evidence on demand.",
     href: "/labs#compliance-pipeline",
     label: "Case study",
   },
   {
     name: "NIST 800-53 SSP in OSCAL",
-    summary: "A machine-readable system security plan.",
+    summary:
+      "21 NIST 800-53 controls are documented in machine-readable OSCAL 1.2.1, with 2 documents validated by compliance-trestle.",
     auditor: "a plan that can be checked automatically.",
     href: "/labs#oscal-ssp",
     label: "OSCAL",
@@ -106,10 +109,11 @@ export const projects = [
     name: "GRC Assurance Engine",
     flagship: true,
     description:
-      "A Flask app for vendor and AI tool risk reviews. The same inputs and the same rule-set version produce the same result. A person records the decision, and the event log keeps a SHA-256 hash chain so a later change to that record is visible. The live demo uses synthetic data only. It is an illustrative prototype. The results are not approvals, certifications, or a substitute for a formal risk process.",
+      "3 frameworks cover vendor and AI tool risk reviews in this Flask app (NIST, plus draft ISO 27001 and ISO 42001 mappings), and each saved decision keeps a SHA-256 hash chain. The same inputs and the same rule-set version produce the same result. A person records the decision, and the event log keeps that chain so a later change to that record is visible. The live demo uses synthetic data only. It is an illustrative prototype. The results are not approvals, certifications, or a substitute for a formal risk process.",
     auditor: "a traceable record of every decision.",
     technologies: ["Python", "Flask"],
     achievements: [
+      "Vendor and AI tool risk reviews mapped across 3 frameworks: NIST, plus draft ISO 27001 and ISO 42001 mappings",
       "Evidence-first vendor and AI tool risk review, with the person's decision kept separate from the score",
       "Explainable rules: the same inputs and the same rule-set version produce the same result",
       "Tamper-evident record of each saved decision, chained with SHA-256",
@@ -127,11 +131,11 @@ export const projects = [
     flagship: true,
     cardName: "Compliance Pipeline Case Study",
     description:
-      "An end-to-end, evidence-first GRC automation pipeline submitted to the GRC Engineering Club prize pool. It runs in my own AWS lab account. Terraform defines compliant AWS S3 storage implementing SC-28, AC-3, CM-6, and AU-3. Rego policies test the Terraform plan before deployment with 6 of 6 tests passing. GitHub Actions gates every pull request and blocks non-compliant merges at the platform level. Cosign provides keyless signing with a cryptographic chain of custody on the evidence artifacts. OSCAL maps every control claim to signed evidence, validated with trestle returning VALID on both documents. The published case study walks the same pipeline week by week, from the Terraform plan to the signed bundle.",
+      "3 Rego policies, with 6 of 6 tests passing, block non-compliant Terraform pull requests before merge in my own AWS lab account. The policies cover SC-28, AC-3, and CM-6. AU-3 is Terraform logging, with no Rego policy. This is an end-to-end, evidence-first GRC automation pipeline submitted to the GRC Engineering Club prize pool. Terraform defines compliant AWS S3 storage implementing SC-28, AC-3, CM-6, and AU-3. GitHub Actions gates every pull request and blocks non-compliant merges at the platform level. Cosign provides keyless signing with a cryptographic chain of custody on the evidence artifacts. OSCAL maps every control claim to signed evidence, validated with trestle returning VALID on both documents. The published case study walks the same pipeline week by week, from the Terraform plan to the signed bundle.",
     auditor: "timestamped evidence on demand.",
     technologies: ["Terraform", "Rego/OPA", "Conftest", "GitHub Actions", "Cosign", "Sigstore", "OSCAL", "compliance-trestle", "AWS S3", "NIST 800-53"],
     achievements: [
-      "6 of 6 Rego policy tests passing across SC-28, AC-3, CM-6, and AU-3 controls",
+      "3 Rego policies, with 6 of 6 tests passing, for SC-28, AC-3, and CM-6. AU-3 is Terraform logging, with no Rego policy",
       "Deliberate CM-6 tagging violation blocked at platform level by branch protection with preserved evidence artifact",
       "Tamper verification proves one appended byte breaks the cryptographic chain immediately",
       "Two OSCAL documents validated with trestle returning VALID on both",
@@ -147,12 +151,12 @@ export const projects = [
     flagship: true,
     cardName: "NIST 800-53 SSP in OSCAL",
     description:
-      "A machine-readable System Security Plan documenting 21 NIST 800-53 controls in OSCAL 1.2.1 format. Component definitions map each control to its implementation evidence and the signed artifacts that prove it. Validated with compliance-trestle returning VALID on both the component definition and profile documents. Written for environments where an assessor needs to check the plan from the file, including FedRAMP and federal reviews that ask for OSCAL.",
+      "21 NIST 800-53 controls are documented in a machine-readable System Security Plan, in OSCAL 1.2.1, with 2 documents validated by compliance-trestle. Component definitions map each control to its implementation evidence and the signed artifacts that prove it. compliance-trestle returned VALID on both the component definition and the profile. Written for environments where an assessor needs to check the plan from the file, including FedRAMP and federal reviews that ask for OSCAL.",
     auditor: "a plan that can be checked automatically.",
     technologies: ["OSCAL 1.2.1", "compliance-trestle", "NIST 800-53", "Python", "JSON", "FedRAMP"],
     achievements: [
       "21 NIST 800-53 controls documented in machine-readable OSCAL 1.2.1 format",
-      "trestle validate returns VALID on both component definition and profile documents",
+      "2 documents validated: trestle validate returns VALID on both the component definition and the profile",
       "Control implementations mapped directly to Cosign-signed evidence artifacts",
       "Each control in the component definition points at the signed artifact that supports it",
     ],
@@ -164,7 +168,7 @@ export const projects = [
     id: "compliance-automation-lab",
     name: "Compliance Automation Lab",
     description:
-      "A GRC engineering build in my own AWS lab account, following the AJ Yawn GRC Engineering for AWS curriculum. It started with four Python tools: control mapping across NIST 800-53, ISO 27001, and SOC 2, automatic risk scoring in a Flask web app, a compliance evidence collector that pulls audit artifacts from APIs, and an AI policy generator running through Ollama. Infrastructure work added a boto3 AWS Config compliance checker and a Terraform baseline. That baseline stage moved the lab account from 40% AT RISK to 78% NEEDS IMPROVEMENT. Security Hub CSPM followed with FSBP and CIS v1.2.0. GRC Engineering Club weekly challenges extended the lab: a GitHub Actions CI/CD gate that blocks non-compliant configs before merge, Cosign keyless signing with tamper verification on infrastructure artifacts, and a NIST 800-53 Rev 5 baseline deployed into Security Hub in the same lab account. After the ten projects, that account measured 83% GOOD.",
+      "My own AWS lab account moved from 40% AT RISK to 78% NEEDS IMPROVEMENT after the Terraform baseline, then measured 83% GOOD after ten projects. This GRC engineering build follows the AJ Yawn GRC Engineering for AWS curriculum. It started with four Python tools: control mapping across NIST 800-53, ISO 27001, and SOC 2, automatic risk scoring in a Flask web app, a compliance evidence collector that pulls audit artifacts from APIs, and an AI policy generator running through Ollama. Infrastructure work added a boto3 AWS Config compliance checker and a Terraform baseline. Security Hub CSPM followed with FSBP and CIS v1.2.0. GRC Engineering Club weekly challenges extended the lab: a GitHub Actions CI/CD gate that blocks non-compliant configs before merge, Cosign keyless signing with tamper verification on infrastructure artifacts, and a NIST 800-53 Rev 5 baseline deployed into Security Hub in the same lab account.",
     technologies: ["Python", "Terraform", "AWS Security Hub", "boto3", "GitHub Actions", "Flask", "Ollama", "NIST 800-53"],
     achievements: [
       "Terraform baseline moved my own AWS lab account from 40% AT RISK to 78% NEEDS IMPROVEMENT",
@@ -182,11 +186,11 @@ export const projects = [
     id: "soc2-evidence-pipeline",
     name: "SOC 2 Evidence Pipeline",
     description:
-      "A fully automated SOC 2 evidence collection pipeline built in my own AWS lab account. It pulls Security Hub findings and AWS Config compliance data using boto3, processes them through pandas, and generates a formatted Excel workbook with separate sheets for each Trust Services Criteria category. Designed to replace manual screenshot-based evidence collection with a repeatable, auditable, code-driven process.",
+      "457 active findings across 7 SOC 2 criteria are collected into a 5-sheet Excel workbook. This fully automated pipeline runs in my own AWS lab account. It pulls Security Hub findings and AWS Config compliance data using boto3, processes them through pandas, and writes that workbook. It replaces manual screenshot-based evidence collection with a repeatable, auditable, code-driven process.",
     technologies: ["Python", "boto3", "AWS Security Hub", "AWS Config", "pandas", "Excel", "SOC 2"],
     achievements: [
+      "457 active findings across 7 SOC 2 criteria collected into a 5-sheet Excel workbook",
       "Pulls live Security Hub findings and Config compliance data automatically via boto3",
-      "Generates formatted Excel workbook with sheets mapped to SOC 2 Trust Services Criteria",
       "Replaces manual screenshot-based evidence collection with a repeatable code-driven process",
       "Built without Audit Manager, which is unavailable in new AWS accounts",
     ],
@@ -198,7 +202,7 @@ export const projects = [
     id: "event-engine",
     name: "Event-Driven Compliance Engine",
     description:
-      "Auto-remediation in my own AWS lab account, on Lambda, EventBridge, and SNS, deployed entirely with Terraform. When AWS Config flags an S3 bucket as non-compliant for public read or write, EventBridge routes the event to a Lambda function that re-enables all four public access block settings and sends an SNS email confirming the fix.",
+      "Auto-remediation in my own AWS lab account runs in about 3.5 seconds, on Lambda, EventBridge, and SNS, deployed entirely with Terraform. When AWS Config flags an S3 bucket as non-compliant for public read or write, EventBridge routes the event to a Lambda function that re-enables all four public access block settings and sends an SNS email confirming the fix.",
     technologies: ["AWS Lambda", "EventBridge", "AWS Config", "SNS", "Terraform", "Python", "boto3"],
     achievements: [
       "Detect-to-fix loop runs in about 3.5 seconds with no human intervention",
@@ -246,7 +250,7 @@ export const projects = [
     id: "okta-collector",
     name: "Okta API Compliance Collector",
     description:
-      "Python tool that connects to a live Okta tenant through the REST API and collects SOC 2 identity evidence: the user roster, per-user MFA enrollment, group memberships, and authentication logs. Each dataset is mapped to its Trust Services Criterion and written to a structured Excel evidence workbook.",
+      "67% MFA compliance, measured on a live Okta tenant, with the failing user documented as a CC6.6 finding. This Python tool connects through the REST API and collects SOC 2 identity evidence: the user roster, per-user MFA enrollment, group memberships, and authentication logs. Each dataset is mapped to its Trust Services Criterion and written to a structured Excel evidence workbook.",
     technologies: ["Python", "Okta REST API", "pandas", "SOC 2", "Identity Governance"],
     achievements: [
       "67% MFA compliance score from real tenant data, with the failing user documented as a CC6.6 finding",
@@ -476,7 +480,7 @@ export const resumeProjects = [
     url: "https://github.com/doneal78/grc-engineering-pipeline",
     tools: "Terraform, OPA/Rego, Conftest, GitHub Actions, Cosign, Sigstore, AWS (S3, CloudTrail, KMS, IAM) in my own lab account, Python, OSCAL, compliance-trestle",
     proof: "6/6 policy tests passing. A merged compliant pull request and a deliberately blocked regression pull request are in the commit history.",
-    text: "Built an evidence-first CI/CD pipeline enforcing NIST 800-53 controls (SC-28, AC-3, CM-6, AU-3) on AWS S3 in my own lab account. Terraform defines the infrastructure. Six Rego policies via OPA/Conftest test the plan before deployment. GitHub Actions blocks non-compliant pull requests with branch protection. Cosign performs keyless signing of evidence artifacts with a Sigstore chain of custody. OSCAL 1.2.1 component definitions map every control to its evidence and validate with compliance-trestle.",
+    text: "Built an evidence-first CI/CD pipeline enforcing NIST 800-53 controls (SC-28, AC-3, CM-6, AU-3) on AWS S3 in my own lab account. Terraform defines the infrastructure. 3 Rego policies via OPA/Conftest test the plan before deployment, with 6 of 6 tests passing. AU-3 is Terraform logging, with no Rego policy. GitHub Actions blocks non-compliant pull requests with branch protection. Cosign performs keyless signing of evidence artifacts with a Sigstore chain of custody. OSCAL 1.2.1 component definitions map every control to its evidence and validate with compliance-trestle.",
   },
   {
     name: "Compliance Automation Lab",
