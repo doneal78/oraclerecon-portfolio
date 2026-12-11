@@ -78,6 +78,9 @@ const forbidden = [
   '(501) 749-4031',
   '5017494031',
   'gitlab.com',
+  'Six Rego policies',
+  '6 Rego policies',
+  '100 findings',
   '1099',
   'healthcare',
 ]
@@ -134,6 +137,16 @@ assertIncludes(home, [
   'ISO/IEC 27001:2022 Lead Auditor Certificate of Competency',
   'ControlRecon labs',
   'a bank that followed SOC 2',
+  '3 frameworks cover vendor and AI tool risk reviews',
+  'draft ISO 27001 and ISO 42001 mappings',
+  'SHA-256 hash chain',
+  'The live demo uses synthetic data only.',
+  '3 Rego policies, with 6 of 6 tests passing',
+  '21 NIST 800-53 controls are documented in machine-readable OSCAL 1.2.1',
+  '2 documents validated by compliance-trestle',
+  'a traceable record of every decision.',
+  'timestamped evidence on demand.',
+  'a plan that can be checked automatically.',
 ], 'home')
 
 assertIncludes(labs, [
@@ -173,6 +186,14 @@ assertIncludes(labs, [
   'https://www.credly.com/badges/17a29276-1b2d-4991-9e11-8421a6f81730/linked_in_profile',
   'Fellow of Management Systems Auditing',
   'Issued November 24, 2026',
+  '3 frameworks cover vendor and AI tool risk reviews',
+  'AU-3 is Terraform logging, with no Rego policy',
+  '457 active findings across 7 SOC 2 criteria',
+  '5-sheet Excel workbook',
+  '2 documents validated by compliance-trestle',
+  '40% AT RISK to 78% NEEDS IMPROVEMENT after the Terraform baseline',
+  'about 3.5 seconds',
+  '67% MFA compliance',
   'https://www.credly.com/badges/55587026-f37a-4274-b73e-4cb3de992236/linked_in_profile',
 ], 'labs')
 
