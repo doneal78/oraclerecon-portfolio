@@ -184,8 +184,6 @@ assertIncludes(labs, [
   'ISO/IEC 42001:2023 Lead Auditor',
   'Issued November 2026',
   'https://www.credly.com/badges/17a29276-1b2d-4991-9e11-8421a6f81730/linked_in_profile',
-  'Fellow of Management Systems Auditing',
-  'Issued November 24, 2026',
   '3 frameworks cover vendor and AI tool risk reviews',
   'AU-3 is Terraform logging, with no Rego policy',
   '457 active findings across 7 SOC 2 criteria',
@@ -194,7 +192,6 @@ assertIncludes(labs, [
   '40% AT RISK to 78% NEEDS IMPROVEMENT after the Terraform baseline',
   'about 3.5 seconds',
   '67% MFA compliance',
-  'https://www.credly.com/badges/55587026-f37a-4274-b73e-4cb3de992236/linked_in_profile',
 ], 'labs')
 
 assertIncludes(resume, [
@@ -204,9 +201,7 @@ assertIncludes(resume, [
   '40% AT RISK',
   'ISO/IEC 27001:2022 Lead Auditor (Certificate of Competency)',
   'ISO/IEC 42001:2023 Lead Auditor',
-  'Fellow of Management Systems Auditing',
   'https://www.credly.com/badges/17a29276-1b2d-4991-9e11-8421a6f81730/linked_in_profile',
-  'https://www.credly.com/badges/55587026-f37a-4274-b73e-4cb3de992236/linked_in_profile',
   'Certificate of Competency earned through training and a skills-based exam.',
   'Issued November 2026',
   'XM Cyber Exposure Management Certification',
