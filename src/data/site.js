@@ -262,6 +262,25 @@ export const projects = [
       { label: "GitHub", href: "https://github.com/doneal78/grc-okta-collector" },
     ],
   },
+  {
+    id: "asm-vm-patching",
+    name: "ASM Vulnerability Management and Patching (TryHackMe room)",
+    description:
+      "I built this free, hands-on TryHackMe room where you play a vulnerability analyst at a made-up company. You find a server the CMDB missed, catch a stale scan, compare findings to CVSS and the real CISA KEV catalog, rank what to patch first, and check the fixes with a rescan. It runs on 3 CSV files, no VM needed, and I wrote a Python answer checker to verify the scoring. The room is private and shared by link.",
+    auditor: "a scored finding list and a short client update.",
+    technologies: ["TryHackMe", "Python", "CSV", "CVSS", "CISA KEV"],
+    achievements: [
+      "7 tasks and 12 questions, about 60 minutes, with no VM needed",
+      "3 CSV files: assets.csv, findings.csv, and kev_extract.csv",
+      "Stale scan flagged at 78 days old against a 30-day rule",
+      "Log4j on the finance server ranks first at 75 under the room priority formula",
+      "Rescan shows Apache 2.4.50 was incomplete; Apache 2.4.51 fixes CVE-2021-41773 and CVE-2021-42013",
+      "Python answer checker, check_answers.py, verifies the scoring",
+    ],
+    links: [
+      { label: "TryHackMe room", href: "https://tryhackme.com/jr/asmvmpatching" },
+    ],
+  },
 ]
 
 export const proof = [

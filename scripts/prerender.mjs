@@ -195,6 +195,14 @@ assertIncludes(labs, [
   'about 3.5 seconds',
   '67% MFA compliance',
   'https://www.credly.com/badges/55587026-f37a-4274-b73e-4cb3de992236/linked_in_profile',
+  'ASM Vulnerability Management and Patching (TryHackMe room)',
+  'https://tryhackme.com/jr/asmvmpatching',
+  'I built this free, hands-on TryHackMe room where you play a vulnerability analyst at a made-up company.',
+  'It runs on 3 CSV files, no VM needed, and I wrote a Python answer checker to verify the scoring.',
+  'The room is private and shared by link.',
+  '7 tasks and 12 questions',
+  'check_answers.py',
+  'a scored finding list and a short client update.',
 ], 'labs')
 
 assertIncludes(resume, [
