@@ -262,6 +262,25 @@ export const projects = [
       { label: "GitHub", href: "https://github.com/doneal78/grc-okta-collector" },
     ],
   },
+  {
+    id: "asm-vm-patching",
+    name: "ASM Vulnerability Management and Patching (TryHackMe room)",
+    description:
+      "7 tasks and 12 questions take about 60 minutes in this free hands-on walkthrough room. It is file-based, with 3 CSV files (assets.csv, findings.csv, and kev_extract.csv), and it needs no VM. Learners play a vulnerability analyst at Northwind Logistics, a made-up company. The room is private and shared by link. Learners find an internet-facing server missing from the CMDB through external attack surface discovery, flag a stale scan that is 78 days old against a 30-day rule, and compare findings to CVSS and the real CISA KEV catalog. They score findings with priority = CVSS x asset criticality x 1.5 if on KEV x 1.25 if past the KEV due date. Log4j on the finance server ranks first at 75. They plan remediation, covering patch vs mitigation, change windows, exceptions with compensating controls, and assigning an owner to unknown assets. A rescan shows the Apache 2.4.50 fix was incomplete. Apache 2.4.51 fixes both CVE-2021-41773 and CVE-2021-42013. Learners then write a short client update. I also wrote a Python answer checker, check_answers.py, to verify the scoring.",
+    auditor: "a scored finding list and a short client update.",
+    technologies: ["TryHackMe", "Python", "CSV", "CVSS", "CISA KEV"],
+    achievements: [
+      "7 tasks and 12 questions, about 60 minutes, with no VM needed",
+      "3 CSV files: assets.csv, findings.csv, and kev_extract.csv",
+      "Stale scan flagged at 78 days old against a 30-day rule",
+      "Log4j on the finance server ranks first at 75 under the room priority formula",
+      "Rescan shows Apache 2.4.50 was incomplete; Apache 2.4.51 fixes CVE-2021-41773 and CVE-2021-42013",
+      "Python answer checker, check_answers.py, verifies the scoring",
+    ],
+    links: [
+      { label: "TryHackMe room", href: "https://tryhackme.com/jr/asmvmpatching" },
+    ],
+  },
 ]
 
 export const proof = [
